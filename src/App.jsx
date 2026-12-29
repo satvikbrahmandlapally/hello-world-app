@@ -1,12 +1,12 @@
-import {UseState} from 'react';
+import {useState} from 'react';
 import {Routes, Route, useNavigate} from 'react-router-dom';
 import './App.css';
-import CompA from './ComponentA.jsx';
-import CompB from './ComponentB.jsx';
-import CompC from './ComponentC.jsx';
-import './ComponentA.css';
-import './ComponentB.css';
-import './ComponentC.css';
+import CompA from './assets/ComponentA.jsx';
+import CompB from './assets/ComponentB.jsx';
+import CompC from './assets/ComponentC.jsx';
+import './assets/ComponentA.css';
+import './assets/ComponentB.css';
+import './assets/ComponentC.css';
 import { BrowserRouter } from 'react-router-dom';
 
 function Navigation()
